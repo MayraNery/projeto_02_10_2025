@@ -1,13 +1,25 @@
 .parent {
-    display: grid;
-    grid-template-columns: 1fr 8fr 1fr;
-    grid-template-rows: 1fr 8fr 1fr;
-    grid-column-gap: 0px;
-    grid-row-gap: 0px;
-    }
+    height: 100%;
+display: grid;
+grid-template-columns: 1fr 5fr 1fr;
+grid-template-rows: 1fr 5fr 1fr;
+grid-column-gap: 9px;
+grid-row-gap: 12px;
+}
+
+.div1 { grid-area: 1 / 1 / 2 / 4; 
+background-color: #a62ab6;}
+
+.div2 { grid-area: 4 / 1 / 5 / 4;
+background-color: #9c3987; }
+
+.div3 { grid-area: 2 / 1 / 4 / 2; 
+background-color: #aa488d;}
+
+.div4 { grid-area: 2 / 3 / 4 / 4;
+background-color: #d336b9; }
+
+.div5 { grid-area: 2 / 2 / 4 / 3; 
+background-color: #f56dd3;}
     
-    .div1 { grid-area: 1 / 1 / 2 / 4; }
-    .div2 { grid-area: 4 / 1 / 5 / 4; }
-    .div3 { grid-area: 2 / 1 / 4 / 2; }
-    .div4 { grid-area: 2 / 3 / 4 / 4; }
-    .div5 { grid-area: 2 / 2 / 4 / 3; }
+    
